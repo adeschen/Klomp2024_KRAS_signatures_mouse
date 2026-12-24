@@ -134,6 +134,11 @@ Please cite the original paper when using these gene sets:
 - **babelgene**: ortholog predictions compiled by the HGNC Comparison of
   Orthology Predictions (HCOP).
 
+## Acknowledgements
+
+The code and documentation of this repository were developed with the assistance
+of [Claude](https://claude.com/claude-code) (Anthropic).
+
 ## License
 
 The code in `code/` is under the [MIT License](LICENSE). This license does not
