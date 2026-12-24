@@ -1,6 +1,6 @@
 ################################################################################
-## Human KRAS signatures of Klomp et al., Science 2024, converted to mouse genes
-## (doi:10.1126/science.adk0775)
+## Human KRAS signatures of Klomp et al., Science 2024, converted to mouse gene
+## sets (doi:10.1126/science.adk0775)
 ##
 ## UP = KRAS-dependent genes (expression goes DOWN when KRAS is suppressed)
 ## DN = KRAS-inhibited genes (expression goes UP when KRAS is suppressed)
