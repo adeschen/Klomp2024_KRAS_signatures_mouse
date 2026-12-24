@@ -1,0 +1,10 @@
+# Data of Klomp et al. 2024: copyright of the authors / AAAS, not redistributed.
+# See README.md for the download link.
+data/science.adk0775_*
+
+# System and editor files
+.DS_Store
+~$*
+.Rproj.user/
+.Rhistory
+.RData
