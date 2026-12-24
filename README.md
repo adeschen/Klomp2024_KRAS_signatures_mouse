@@ -139,6 +139,11 @@ Please cite the original paper when using these gene sets:
 - **babelgene**: ortholog predictions compiled by the HGNC Comparison of
   Orthology Predictions (HCOP).
 
+## Version
+
+**1.0** (24 December 2026): first version. Eight gene sets, made with the MSigDB
+v2026.2.Mm chip and babelgene 22.9.
+
 ## Author
 
 Astrid Deschênes ([@adeschen](https://github.com/adeschen))
