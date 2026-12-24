@@ -13,6 +13,8 @@
 ##   PDAC_KRAS_ERK   changed by both KRAS siRNA and ERK inhibitor (Data S4)
 ##   MEDRANK_KRAS_ERK  top 200 by median rank of log2FC in KRAS siRNA, ERK
 ##                   inhibitor and KRAS inhibitor experiments (Data S4)
+##   PDAC_KRAS_IKRAS  changed by KRAS siRNA, KRAS inhibitor and Kras switch-off
+##                   in the mouse iKras tumors (Data S4)
 ##
 ## Human to mouse: babelgene, best-supported ortholog of each human gene, looked
 ## up by human Ensembl ID, then by symbol when the ID is not found. Mouse
@@ -119,7 +121,9 @@ signatures <- list(
     KLOMP_HUMAN_PDAC_KRAS_ERK_UP    = readS4("PDAC_siKRAS_ERKi_UP"),
     KLOMP_HUMAN_PDAC_KRAS_ERK_DN    = readS4("PDAC_siKRAS_ERKi_DN"),
     KLOMP_HUMAN_MEDRANK_KRAS_ERK_UP = readS4("med_rank_siKRAS_ERKi_KRASi_UP"),
-    KLOMP_HUMAN_MEDRANK_KRAS_ERK_DN = readS4("med_rank_siKRAS_ERKi_KRASi_DN"))
+    KLOMP_HUMAN_MEDRANK_KRAS_ERK_DN = readS4("med_rank_siKRAS_ERKi_KRASi_DN"),
+    KLOMP_HUMAN_PDAC_KRAS_IKRAS_UP  = readS4("PDAC_siKRAS_KRASi_iKras_UP"),
+    KLOMP_HUMAN_PDAC_KRAS_IKRAS_DN  = readS4("PDAC_siKRAS_KRASi_iKras_DN"))
 
 genes <- do.call(rbind, lapply(names(signatures), function(n) {
     x <- signatures[[n]]

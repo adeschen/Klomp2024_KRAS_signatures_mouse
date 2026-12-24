@@ -21,6 +21,8 @@ To regenerate it, follow the steps below.
 | `KLOMP_HUMAN_PDAC_KRAS_ERK_DN` | 308 | 303 |
 | `KLOMP_HUMAN_MEDRANK_KRAS_ERK_UP` | 200 | 194 |
 | `KLOMP_HUMAN_MEDRANK_KRAS_ERK_DN` | 200 | 194 |
+| `KLOMP_HUMAN_PDAC_KRAS_IKRAS_UP` | 40 | 40 |
+| `KLOMP_HUMAN_PDAC_KRAS_IKRAS_DN` | 26 | 26 |
 
 - **UP**: KRAS-dependent genes. Their expression goes *down* when KRAS is suppressed.
 - **DN**: KRAS-inhibited genes. Their expression goes *up* when KRAS is suppressed.
@@ -33,6 +35,7 @@ negative for UP and positive for DN.
 | `PDAC_KRAS` | Eight human pancreatic cancer cell lines, KRAS siRNA for 24 h: FDR < 0.05 and \|log2FC\| > 0.5 (677 UP, 1,051 DN), then the top 200 of each | Data S1 |
 | `PDAC_KRAS_ERK` | Genes changed by both KRAS siRNA and ERK inhibitor | Data S4 |
 | `MEDRANK_KRAS_ERK` | Top 200 by median rank of log2FC across KRAS siRNA, ERK inhibitor and KRAS inhibitor | Data S4 |
+| `PDAC_KRAS_IKRAS` | Genes changed in all three KRAS-loss experiments: KRAS siRNA in human cell lines, KRAS inhibitor in human tumors grown in mice, and *Kras* switched off in the mouse iKras tumors | Data S4 |
 
 ## Regenerate the files
 
@@ -116,6 +119,8 @@ human genes and their orthologs do not change.
 - The paper does not say how the top 200 genes of `PDAC_KRAS` were ranked. They
   are ranked by log2FC here, so a few genes may differ from the authors' list.
 - `PDAC_KRAS_ERK_DN` has 308 genes in Data S4, while the text of the paper gives 307.
+- `PDAC_KRAS_IKRAS` is partly based on mouse tumors, unlike the other three
+  signatures. It is also small, so GSEA has less power with it.
 - *Kras* itself is in `PDAC_KRAS_UP`, because it was the target of the siRNA.
 - A few human genes have no symbol in the source files. They are absent from the
   human GMT, but are listed by Ensembl ID in
