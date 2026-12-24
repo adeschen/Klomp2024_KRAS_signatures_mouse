@@ -134,6 +134,10 @@ Please cite the original paper when using these gene sets:
 - **babelgene**: ortholog predictions compiled by the HGNC Comparison of
   Orthology Predictions (HCOP).
 
+## Author
+
+Astrid Deschênes ([@adeschen](https://github.com/adeschen))
+
 ## Acknowledgements
 
 The code and documentation of this repository were developed with the assistance
