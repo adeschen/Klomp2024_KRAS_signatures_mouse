@@ -5,6 +5,7 @@ data/science.adk0775_*
 # System and editor files
 .DS_Store
 ~$*
+*.Rproj
 .Rproj.user/
 .Rhistory
 .RData
