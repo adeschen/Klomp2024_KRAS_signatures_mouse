@@ -1,4 +1,4 @@
-# Human KRAS signatures of Klomp et al. 2024, converted to mouse genes
+# Human KRAS signatures of Klomp et al. 2024, converted to mouse gene sets
 
 This repository converts the human KRAS and ERK gene signatures published by
 Klomp et al. (*Science* 2024, [doi:10.1126/science.adk0775](https://doi.org/10.1126/science.adk0775))
